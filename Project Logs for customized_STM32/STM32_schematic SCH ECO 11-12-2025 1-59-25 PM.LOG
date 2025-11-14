@@ -1,0 +1,8 @@
+Remove Pin=J?-2 From Net=MCU_SWDIO
+Remove Pin=J?-3 From Net=MCU_NRST
+Remove Pin=J?-4 From Net=MCU_SWCLK
+Remove Pin=J?-6 From Net=MCU_SWO
+Change Component Footprint: Designator=C15 Old Footprint=CAPC0402(1005)60_L New Footprint=CAP_0402
+Change Component Comment: Designator=C15 Old Comment=Capacitor 100nF +/-20% 25V 0402 New Comment=100n
+Change Pin Designator/Name:  Old Designator=C15-1 Old Name=1 New Designator =2 New Name=2
+Change Pin Designator/Name:  Old Designator=C15-2 Old Name=2 New Designator =1 New Name=1

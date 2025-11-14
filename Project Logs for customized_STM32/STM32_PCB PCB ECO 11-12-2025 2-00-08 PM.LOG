@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=GND Pin=C15-1
+Removed Pin From Net: NetName=+3V3 Pin=C15-2
+Change Component Footprint: Designator=C15 Old Footprint=CAP_0402 New Footprint=CAPC0402(1005)60_L
+Change Component Footprint: Designator=J2 Old Footprint=TC2030-FP New Footprint=TC2030-NL-FP
+Change Component Comment : Designator=C15 Old Comment=100n New Comment=Capacitor 100nF +/-20% 25V 0402
+Change Component Comment : Designator=J2 Old Comment=TC2030 New Comment=TC2030-NL
+Change Managed Component Library Link : Designator=C15 Old VaultGUID= New VaultGUID=50AE4B4B-CA67-4CCC-9B85-BF63ECC0DD7C Old ItemGUID= New ItemGUID=5C16BEA5-31AD-4859-B45C-1EAAF0D545E5 Old RevisionGUID= New RevisionGUID=9C4002D6-2226-4302-B629-66AA810BBDFE
+Change component parameters: Designator = "C15" ("C15"); Footprint = "CAP_0402"; UniqueID = "\XTEZSRQK" ("\XTEZSRQK")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "25V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "J2" ("J2"); Footprint = "TC2030-FP"; UniqueID = "\ZRXHXRIM" ("\ZRXHXRIM")
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Tag-Connect"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "TC2030-NL-FP"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=C15-1
+Added Pin To Net: NetName=GND Pin=C15-2
+Added Room: Name=STM32_schematic

@@ -1,0 +1,4 @@
+Change component parameters: Designator = "J2" ("J2"); Footprint = "TC2030-NL-FP"; UniqueID = "\UYZALQPU" ("\UYZALQPU")
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "Tag-Connect"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = "TC2030-NL-FP"; VariantName = "[No Variations]"
+Added Room: Name=STM32_schematic

@@ -1,0 +1,15 @@
+Change Managed Component Library Link : Designator=C15 Old VaultGUID= New VaultGUID=50AE4B4B-CA67-4CCC-9B85-BF63ECC0DD7C Old ItemGUID= New ItemGUID=5C16BEA5-31AD-4859-B45C-1EAAF0D545E5 Old RevisionGUID= New RevisionGUID=9C4002D6-2226-4302-B629-66AA810BBDFE
+Change component parameters: Designator = "C15" ("C15"); Footprint = "CAP_0402"; UniqueID = "\XTEZSRQK" ("\XTEZSRQK")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "25V"; VariantName = "[No Variations]"
+Added Room: Name=STM32_schematic
